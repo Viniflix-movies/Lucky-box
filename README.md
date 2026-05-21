@@ -1,2 +1,0 @@
-# Lucky-box
-Government approved 
